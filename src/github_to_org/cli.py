@@ -51,7 +51,7 @@ def write(repo, org, log_level):
     for repo_name, text in output.items():
         console.rule(repo_name)
         if text:
-            console.print(text)
+            console.print(text, markup=False, soft_wrap=True)
         else:
             console.print("[green bold] :heavy_check_mark: All tasks already in org!")
 

@@ -4,6 +4,7 @@ gh-key = # Add a token: https://github.com/settings/tokens/new
 
 [repos]  # This section contains all repo-specific settings.
 org-file = "/home/steven/org/work.org"  # The org-file that should contain the output.
+# reviews = true  # Include direct review requests independently of issue filters.
 
 [repos.defaults.filters]    # The "defaults" dict contains default settings for each org/repo
 assignee = "steven-murray"  # The "filters" filter out particular issues/prs completely
@@ -16,6 +17,10 @@ prs = false
 state = "open"
 
 [repos.steven-murray.hankel]  # Specify to get issues from my "hankel" repo.
+
+# Optionally set a deadline in days from the PR's creation date.
+# [repos.steven-murray.hankel.schedule.pr_review]
+# deadline = 2
 
 [[repos.steven-murray.hankel.priority]]
 # Specify how to assign priorities to each issue. There can be multiple values of this
